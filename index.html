@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Світові компанії</title>
+    <style>
+       
+body {
+    font-family: Arial, sans-serif;
+    background: #1e409f;
+    color: #f1f5ff;
+    line-height: 1.7;
+}
+header {
+    min-height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    background:
+    linear-gradient(120deg, rgba(30, 124, 186, 0.9),
+    rgba(25, 71, 196, 0.8)),
+    radial-gradient(circle at top right, #2856a8, #1d8faf);
+}
+
+header h1 {
+    font-size: clamp(32px, 6vw, 58px);
+    max-width: 900px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg,#65d5ff,#a58bff);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+header p {
+    font-size: 19px;
+    color: #c2cce3;
+    max-width: 700px;
+}
+
+.tag {
+    color: #70d8ff;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 65px 22px;
+}
+
+.section-title {
+    font-size: 30px;
+    color: #78d8ff;
+    margin-bottom: 25px;
+}
+
+.description {
+    color: #c2cce3;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: linear-gradient(145deg,#455c93,#4f7ade);
+    border: 1px solid #5549c1;
+    border-radius: 16px;
+    padding: 25px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #68cfff;
+    box-shadow: 0 10px 30px #122ddcdf;
+}
+
+.card h3 {
+    color: #83d9ff;
+    margin-bottom: 12px;
+    font-size: 21px;
+}
+
+.card p {
+    color: #b9c6df;
+    font-size: 15px;
+}
+.info-block {
+    background: linear-gradient(110deg,#1b5ed3,#16a1c7);
+    border-left: 4px solid #157aa9;
+    border-radius: 12px;
+    padding: 30px;
+    margin-top: 25px;
+}
+
+.info-block p {
+    color: #c6d2e9;
+}
+
+ul {
+    padding-left: 22px;
+    color: #c6d2e9;
+}
+
+li {
+    margin-bottom: 12px;
+}
+
+.conclusion {
+    text-align: center;
+    padding: 75px 25px;
+    background: linear-gradient(120deg,#101d3b,#25204c);
+}
+
+.conclusion h2 {
+    color: #4457eb;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.conclusion p {
+    max-width: 850px;
+    margin: auto;
+    color: #d0d9ec;
+    font-size: 17px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #000000a0;
+    color: #355491;
+    font-size: 13px;
+}
+
+@media(max-width:600px) {
+    .container {
+        padding: 45px 18px;
+    }
+    .section-title {
+        font-size: 25px;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Кросбраузерність</h1>
+        <p>Andy Grove, Intel;</p>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h2>1 Кремнієва долина (Silicon Valley)</h2>
+            <p>Усі представлені компанії (Apple, Intel, Oracle, Sun Microsystems, Netscape, Cisco, HP та інші) базуються в одному регіоні штату Каліфорнія (США) — <strong>Кремнієвій долині</strong>. Саме вона стала світовим центром високих технологій.</p>
+        </div>
+
+        <div class="card">
+            <h2>2 Творці комп’ютерної та інтернет-революції</h2>
+            <p>Наприкінці 1990-х років ці люди та їхні компанії створили фундамент сучасного цифрового світу: від мікропроцесорів (Intel) та комп'ютерів (Apple, HP) до мережевого обладнання (Cisco), баз даних (Oracle) і перших браузерів (Netscape).</p>
+        </div>
+
+        <div class="card">
+            <h2>3 Унікальна бізнес система</h2>
+            <p>На обкладинці зображені не лише керівники технологічних гігантів, а й венчурні інвестори (Джон Дорр) та юристи (Ларрі Сонсіні). Це показує, що успіх Долини тримається на тісній співпраці інженерів, інвесторів та бізнес-консультантів.</p>
+        </div>
+
+        <div class="card">
+            <h2>4 Конкуренція та співпраця одночасно</h2>
+            <p>Ці компанії жорстко конкурували між собою за ринок, але водночас створювали спільні стандарти, переманювали фахівців і разом формували культуру інновацій, яка змінила життя всього людства.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>К П Н Л</p>
+    </footer>
+
+</body>
+</html>
